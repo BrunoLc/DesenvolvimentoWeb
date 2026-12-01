@@ -6,9 +6,11 @@ Feita em **PHP puro** (sem framework), **MySQL** com PDO e autenticação por **
 
 ## Integrantes
 
-- Nome do aluno 1
-- Nome do aluno 2
-- Nome do aluno 3
+- Mateus Mota
+- Bruno Lyra
+- Iago Lima
+- Victor Hugo
+- Matheus Medeiros
 
 ## Como rodar
 
